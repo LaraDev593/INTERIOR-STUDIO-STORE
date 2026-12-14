@@ -174,8 +174,8 @@ $(document).ready(function () {
         slidesToScroll: 1, 
         arrows: true,
         appendArrows: $('.projects-controls'),
-        prevArrow: '<button type="button" class="slick-prev"><img src="/images/slider/prev.png" alt="prev"></button>',
-        nextArrow: '<button type="button" class="slick-next"><img src="/images/slider/next.png" alt="next"></button>',
+        prevArrow: '<button type="button" class="slick-prev"><img src="./images/slider/prev.png" alt="prev"></button>',
+        nextArrow: '<button type="button" class="slick-next"><img src="./images/slider/next.png" alt="next"></button>',
         responsive: [
             {
                 breakpoint: 1200, 
